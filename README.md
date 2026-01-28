@@ -3,7 +3,7 @@
 Welcome to my GitHub profile! I'm a passionate software developer with a background in Electronics and Communication Engineering. I love building web applications, exploring backend development, and constantly learning new technologies.
 
 ## About Me
-
+- 🤓 Student at Freshworks STS Software Academy
 - 🎓 Diploma in Electronics and Communication Engineering  
 - 💻 Self-taught programmer | Aspiring Software Engineer  
 - ✨ Interested in Full-Stack Development 
