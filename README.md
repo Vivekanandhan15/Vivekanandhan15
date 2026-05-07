@@ -3,33 +3,37 @@
 Welcome to my GitHub profile! I'm a passionate software developer with a background in Electronics and Communication Engineering. I love building web applications, exploring backend development, and constantly learning new technologies.
 
 ## About Me
-- 🤓 Student at Freshworks STS Software Academy
+- Software Engineer Intern At Zerberus.ai
+- 🤓 Studied at Freshworks STS Software Academy
 - 🎓 Diploma in Electronics and Communication Engineering  
-- 💻 Self-taught programmer | Aspiring Software Engineer  
-- ✨ Interested in Full-Stack Development 
+- 💻 Self-taught programmer | Software Engineer  
+- ✨ Interested in Full-Stack Development and Backend Engineering
 - 🌱 Currently learning: Python and DSA  
 - 🎯 Goals for 2026: Build impactful projects, contribute to open-source, and grow as a developer  
 
 ## Tech Stack
 
 **Languages:**  
-`HTML` `CSS` `JavaScript` `Python` 
+`JavaScript` `Python` `C#`
 
 **Frameworks & Libraries:**  
- `FastAPI`    
+ `FastAPI` `React` `Node.js` `Express.js`
 
 **Tools & Platforms:**  
-`Git` `GitHub` `Visual Studio Code` `Visual Studio` `SQL SERVER`  `Postgresql` 
+`Git` `GitHub` `Visual Studio Code` `Visual Studio` `SQL SERVER`  `Postgresql` `Neon` `Render`
+`Vercel` `netlify` `Postman` `Swagger` `Docker`
 
 ## Projects
 
-- **Smart To-Do App** – A clean and smart task manager   
-- **Weather App** – Real-time weather forecast app  
+- **DOZO Acadmey Management System** – One Platform for All your Academy Works   
+- **Weather App** – Real-time weather forecast app
+- **NGO Website** - A Freelancing Project
 - More coming soon...
 
 ## Let's Connect
 
 - Email: vivekanandhanp15@gmail.com
+- Phone : +91 9585840352
 
 ---
 
