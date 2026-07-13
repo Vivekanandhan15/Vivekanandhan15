@@ -3,7 +3,7 @@
 Welcome to my GitHub profile! I'm a passionate software developer with a background in Electronics and Communication Engineering. I love building web applications, exploring backend development, and constantly learning new technologies.
 
 ## About Me
-- Software Engineer Intern At Zerberus.ai
+- 💻 Junior Software Engineer at India InfoTech
 - 🤓 Studied at Freshworks STS Software Academy
 - 🎓 Diploma in Electronics and Communication Engineering  
 - 💻 Self-taught programmer | Software Engineer  
@@ -17,11 +17,11 @@ Welcome to my GitHub profile! I'm a passionate software developer with a backgro
 `JavaScript` `Python` `C#`
 
 **Frameworks & Libraries:**  
- `FastAPI` `React` `Node.js` `Express.js`
+ `FastAPI` `React` `Node.js` `Express.js` `.Net`
 
 **Tools & Platforms:**  
 `Git` `GitHub` `Visual Studio Code` `Visual Studio` `SQL SERVER`  `Postgresql` `Neon` `Render`
-`Vercel` `netlify` `Postman` `Swagger` `Docker`
+`Vercel` `netlify` `Postman` `Swagger` `Docker` `AWS` `Jira`  `Redis` 
 
 ## Projects
 
