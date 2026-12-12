@@ -3,8 +3,7 @@
 Welcome to my GitHub profile! I'm a passionate software developer with a background in Electronics and Communication Engineering. I love building web applications, exploring backend development, and constantly learning new technologies.
 
 ## About Me
-- 💻 Junior Software Engineer at India InfoTech
-- 🤓 Studied at Freshworks STS Software Academy
+- 💻 Junior Software Engineer at Brightaira 
 - 🎓 Diploma in Electronics and Communication Engineering  
 - 💻 Self-taught programmer | Software Engineer  
 - ✨ Interested in Full-Stack Development and Backend Engineering
